@@ -1,1 +1,4 @@
 massage-preview.html
+dist/
+.wrangler/
+.claude/
