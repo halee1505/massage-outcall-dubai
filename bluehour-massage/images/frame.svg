@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250">
+  <defs>
+    <radialGradient id="r" cx=".7" cy=".25" r=".9">
+      <stop offset="0" stop-color="#2A3A66"/>
+      <stop offset=".55" stop-color="#152038"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#r)"/>
+  <circle cx="700" cy="300" r="60" fill="#CDAE78" fill-opacity=".55"/>
+  <circle cx="725" cy="285" r="60" fill="#18233D"/>
+  <g fill="#CDAE78" fill-opacity=".5">
+    <circle cx="180" cy="200" r="3"/><circle cx="320" cy="140" r="2"/><circle cx="460" cy="260" r="2.5"/>
+    <circle cx="860" cy="520" r="2"/><circle cx="120" cy="560" r="2"/><circle cx="540" cy="460" r="1.8"/>
+  </g>
+  <text x="500" y="820" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" letter-spacing="8" fill="#CDAE78" fill-opacity=".6">PHOTO</text>
+</svg>

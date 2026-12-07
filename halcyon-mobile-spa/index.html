@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halcyon Mobile Spa — Home &amp; Hotel Massage in Dubai</title>
+  <meta name="description" content="Halcyon brings a qualified massage therapist, a portable table and fresh linens to your apartment, villa or hotel room in Dubai. Swedish, deep tissue, Thai, hot stone and couples sessions, booked on WhatsApp.">
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:title" content="Halcyon Mobile Spa — Massage at Home or in Your Hotel, Dubai">
+  <meta property="og:description" content="A calm, well-run massage appointment wherever you are staying in Dubai.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F6F1EA">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Halcyon Mobile Spa",
+    "areaServed": "Dubai",
+    "telephone": "+971500000001",
+    "openingHours": "Mo-Su 00:00-23:59",
+    "priceRange": "AED"
+  }
+  </script>
+  <style>
+    :root {
+      --cream: #F7F8F4;
+      --paper: #FFFFFF;
+      --sage: #173B3C;
+      --sage-soft: #D6E1D4;
+      --ink: #173B3C;
+      --ink-soft: #536866;
+      --clay: #B08D57;
+      --bronze: #805E2E;
+      --hairline: #DCE3DB;
+      --radius: 0px;
+      --mono: "DM Mono", ui-monospace, monospace;
+      --shadow: 0 30px 60px -34px rgba(23, 59, 60, .45);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Manrope", system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--cream);
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; line-height: 1.12; margin: 0; }
+    p { margin: 0; }
+
+    .wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+    .eyebrow { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--clay); }
+    .section { padding: 110px 0; }
+    .section--paper { background: var(--paper); }
+    .section--deep { background: var(--sage); color: #fff; }
+    .section--deep .section__head h2 { color: #fff; }
+    .section--deep .section__head p { color: rgba(255,255,255,.72); }
+    .section--deep .eyebrow { color: #D9BE8C; }
+    .section--mint { background: var(--sage-soft); }
+    .section__head { max-width: 640px; margin-bottom: 56px; }
+    .section__head h2 { font-size: clamp(34px, 4.4vw, 52px); margin: 14px 0 16px; }
+    .section__head p { color: var(--ink-soft); }
+
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 16px 26px; border-radius: 0; border: 0;
+      font: 500 13px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; cursor: pointer;
+      transition: transform .2s ease, background .2s ease, color .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button--solid { background: var(--ink); color: var(--cream); }
+    .button--solid:hover { background: var(--bronze); }
+    .button--ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+    .button--clay { background: var(--bronze); color: #fff; }
+    .button svg { width: 18px; height: 18px; }
+
+    /* announcement + header */
+    .notice { background: var(--sage); color: #E9DCC0; font-family: var(--mono); letter-spacing: .06em; font-size: 12.5px; text-align: center; padding: 9px 20px; }
+    .masthead { position: sticky; top: 0; z-index: 30; background: rgba(247, 248, 244, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--hairline); }
+    .masthead__row { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand__mark { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--sage); background: transparent !important; color: var(--sage) !important; background: var(--sage); display: grid; place-items: center; color: var(--cream); font-family: "Playfair Display", serif; font-size: 20px; }
+    .brand__name { font-family: "Playfair Display", serif; font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+    .brand__name small { display: block; font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); margin-top: 2px; }
+    .mainnav { display: flex; gap: 30px; font-size: 15px; font-weight: 500; }
+    .mainnav a { text-decoration: none; color: var(--ink-soft); }
+    .mainnav a:hover { color: var(--ink); }
+    .masthead__actions { display: flex; align-items: center; gap: 18px; }
+    .masthead__phone { font-weight: 600; font-size: 15px; text-decoration: none; }
+    .menu-toggle { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
+    .menu-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px 0; }
+    @media (max-width: 960px) {
+      .mainnav, .masthead__phone { display: none; }
+      .menu-toggle { display: block; }
+      .mainnav.is-open { display: flex; flex-direction: column; position: absolute; top: 76px; left: 0; right: 0; background: var(--paper); padding: 20px; border-bottom: 1px solid var(--hairline); gap: 16px; }
+    }
+    @media (max-width: 480px) { .masthead__actions .button { display: none; } }
+
+    /* hero */
+    .hero { padding: 70px 0 100px; }
+    .hero__grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 64px; align-items: center; }
+    .hero h1 { font-size: clamp(42px, 6vw, 74px); letter-spacing: -.02em; margin: 18px 0 22px; }
+    .hero h1 em { font-style: italic; color: var(--bronze); }
+    .hero__lead { font-size: 19px; color: var(--ink-soft); max-width: 520px; }
+    .hero__points { list-style: none; padding: 0; margin: 30px 0 36px; display: grid; gap: 12px; }
+    .hero__points li { display: flex; gap: 12px; align-items: flex-start; }
+    .hero__points li::before { content: ""; flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: var(--sage-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%235F6F5C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat; }
+    .hero__ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .hero__visual { position: relative; }
+    .hero__photo { border-radius: 0; overflow: hidden; aspect-ratio: 4 / 5; box-shadow: var(--shadow); }
+    .hero__photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    .planner {
+      position: absolute; left: -48px; bottom: 36px; width: 300px;
+      background: var(--paper); border-radius: 0; padding: 24px; border-top: 3px solid var(--clay); box-shadow: var(--shadow);
+    }
+    .planner h3 { font-size: 20px; margin-bottom: 14px; }
+    .planner label { display: block; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); margin: 12px 0 6px; }
+    .planner select {
+      width: 100%; padding: 11px 12px; border-radius: 0; border: 1px solid var(--hairline);
+      background: var(--cream); font: 500 15px "Manrope", sans-serif; color: var(--ink);
+    }
+    .planner .button { width: 100%; margin-top: 18px; }
+    @media (max-width: 960px) {
+      .hero__grid { grid-template-columns: 1fr; }
+      .planner { position: relative; left: auto; bottom: auto; z-index: 2; width: auto; margin-top: -60px; margin-inline: 16px; }
+    }
+
+    /* areas strip */
+    .areas-strip { border-block: 1px solid var(--hairline); padding: 22px 0; background: var(--paper); }
+    .areas-strip__row { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; justify-content: center; font-size: 15px; color: var(--ink-soft); }
+    .areas-strip__row strong { color: var(--ink); }
+
+    /* treatments */
+    .tgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .tcard { color: var(--ink); background: var(--paper); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--hairline); transition: box-shadow .25s ease, transform .25s ease; }
+    .tcard:hover { box-shadow: var(--shadow); transform: translateY(-4px); }
+    .tcard__media { aspect-ratio: 3 / 4; overflow: hidden; position: relative; }
+    .tcard__media img { width: 100%; height: 100%; object-fit: cover; }
+    .tcard__tag { position: absolute; top: 10px; left: 10px; background: var(--paper); color: var(--clay); font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; padding: 7px 12px; }
+    .tcard__body { padding: 14px 14px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .tcard__body h3 { font-size: 18px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .tcard__kicker { font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--clay); }
+    .tcard__body p { color: var(--ink-soft); font-size: 12.5px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .tcard__pills { display: none !important; }
+    .tcard__pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tcard__pills span { font-family: var(--mono); font-size: 11.5px; letter-spacing: .04em; color: var(--ink-soft); border: 1px solid var(--hairline); padding: 4px 10px; }
+    .tcard__foot { margin-top: auto; padding-top: 8px; display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+    .tcard__price { font-size: 11px; color: var(--ink-soft); font-family: var(--mono); letter-spacing: .06em; }
+    .tcard__price b { font-family: "Playfair Display", serif; font-size: 16px; color: var(--ink); font-weight: 600; }
+    .tcard__foot .button { width: 100%; padding: 13px 10px; font-size: 12px; background: var(--clay); color: #fff; }
+    .tcard__foot .button:hover { background: var(--bronze); }
+    @media (max-width: 1100px) { .tgrid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) {
+      .tgrid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .tcard__tag { top: 8px; left: 8px; font-size: 9px; letter-spacing: .1em; padding: 5px 8px; }
+      .tcard__body { padding: 10px 10px 10px; gap: 4px; }
+      .tcard__body h3 { font-size: 15px; line-height: 1.2; }
+      .tcard__body h3 .tcard__kicker { display: none; }
+      .tcard__kicker { font-size: 8.5px; letter-spacing: .1em; }
+      .tcard__body p { font-size: 11.5px; line-height: 1.45; }
+      .tcard__price b { font-size: 14px; }
+      .tcard__foot { gap: 6px; padding-top: 6px; }
+      .tcard__foot .button { padding: 11px 6px; font-size: 11px; letter-spacing: .1em; gap: 6px; }
+    }
+
+    /* price table */
+    .rates { width: 100%; border-collapse: collapse; background: var(--paper); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--hairline); }
+    .rates th, .rates td { padding: 18px 22px; text-align: left; border-bottom: 1px solid var(--hairline); }
+    .rates thead th { background: var(--sage); color: #fff; font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; }
+    .rates tbody th { font-family: "Playfair Display", serif; font-weight: 500; font-size: 19px; }
+    .rates td { font-weight: 600; }
+    .rates tbody tr:last-child > * { border-bottom: 0; }
+    .rates-note { margin-top: 16px; font-size: 14px; color: var(--ink-soft); }
+    .rates-scroll { overflow-x: auto; }
+    @media (max-width: 640px) {
+      .rates th, .rates td { padding: 12px 6px; }
+      .rates th:first-child { padding-left: 12px; }
+      .rates td { white-space: nowrap; font-size: 12.5px; }
+      .rates tbody th { font-size: 14.5px; line-height: 1.25; }
+      .rates thead th { font-size: 9.5px; letter-spacing: .06em; white-space: nowrap; }
+      .rates thead th:first-child { white-space: normal; }
+    }
+
+    /* steps */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; counter-reset: step; position: relative; }
+    .steps::before { content: ""; position: absolute; top: 27px; left: 8%; right: 8%; height: 2px; background: repeating-linear-gradient(90deg, var(--sage) 0 8px, transparent 8px 16px); opacity: .4; }
+    .step { position: relative; text-align: center; padding: 0 12px; }
+    .step__num { counter-increment: step; width: 56px; height: 56px; border-radius: 50%; background: var(--paper); border: 2px solid var(--sage); margin: 0 auto 22px; display: grid; place-items: center; font-family: "Playfair Display", serif; font-size: 22px; color: var(--sage); }
+    .step__num::before { content: counter(step); }
+    .step h3 { font-size: 23px; margin-bottom: 8px; }
+    .step p { color: var(--ink-soft); font-size: 15.5px; }
+    @media (max-width: 800px) { .steps { grid-template-columns: 1fr; } .steps::before { display: none; } }
+
+    /* kit */
+    .kit { display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; align-items: center; }
+    .kit__photo { border-radius: var(--radius); overflow: hidden; aspect-ratio: 1; }
+    .kit__photo img { width: 100%; height: 100%; object-fit: cover; }
+    .kit__list { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 30px; margin-top: 34px; }
+    .kit__item h3 { font-family: "Manrope", sans-serif; font-weight: 700; font-size: 17px; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; }
+    .kit__item h3 i { width: 34px; height: 34px; border-radius: 0; background: var(--sage-soft); display: inline-grid; place-items: center; font-style: normal; font-size: 17px; }
+    .kit__item p { color: var(--ink-soft); font-size: 15px; }
+    @media (max-width: 900px) { .kit { grid-template-columns: 1fr; gap: 40px; } }
+    @media (max-width: 520px) { .kit__list { grid-template-columns: 1fr; } }
+
+    /* coverage */
+    .coverage { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+    .coverage__box { background: var(--paper); border-radius: var(--radius); padding: 32px; border: 1px solid var(--hairline); }
+    .coverage__box h3 { font-size: 26px; margin-bottom: 10px; }
+    .coverage__box p { color: var(--ink-soft); margin-bottom: 20px; }
+    .coverage__box ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 24px; }
+    .coverage__box li { padding: 7px 0; border-bottom: 1px solid var(--hairline); break-inside: avoid; font-weight: 500; }
+    @media (max-width: 800px) { .coverage { grid-template-columns: 1fr; } }
+
+    /* reviews (placeholders) */
+    .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .review { background: var(--paper); border-radius: var(--radius); padding: 28px; border: 1px dashed #CFC5B6; }
+    .review__stars { color: var(--clay); letter-spacing: 3px; margin-bottom: 12px; }
+    .review p { color: var(--ink-soft); font-style: italic; }
+    .review footer { margin-top: 18px; font-weight: 700; font-size: 14px; }
+    @media (max-width: 900px) { .reviews { grid-template-columns: 1fr; } }
+
+    /* faq */
+    .faq { max-width: 820px; }
+    .faq details { background: var(--paper); border-radius: 0; margin-bottom: 12px; border: 1px solid var(--hairline); }
+    .faq summary { cursor: pointer; list-style: none; padding: 22px 26px; font-weight: 600; font-size: 17.5px; display: flex; justify-content: space-between; gap: 18px; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; font-size: 24px; line-height: 1; color: var(--sage); transition: transform .2s; }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq details p { padding: 0 26px 24px; color: var(--ink-soft); }
+
+    /* closing */
+    .closing { background: var(--clay); color: #fff; border-radius: 0; padding: 70px 50px; text-align: center; }
+    .closing h2 { font-size: clamp(32px, 4.4vw, 50px); margin-bottom: 14px; }
+    .closing p { opacity: .85; max-width: 560px; margin: 0 auto 30px; }
+    .closing .button--solid { background: var(--sage); color: #fff; }
+
+    /* footer */
+    .site-footer { padding: 80px 0 34px; font-size: 15px; color: rgba(255,255,255,.7); background: var(--sage); }
+    .site-footer .brand__name, .site-footer h4 { color: #fff; }
+    .site-footer .brand__mark { border-color: #fff; color: #fff !important; }
+    .site-footer .brand__name small { color: rgba(255,255,255,.6); }
+    .site-footer a:hover { color: #fff !important; }
+    .site-footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
+    .site-footer h4 { margin: 0 0 14px; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+    .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .site-footer a { text-decoration: none; }
+    .site-footer a:hover { color: var(--ink); }
+    .site-footer__base { margin-top: 56px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.15); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    @media (max-width: 860px) { .site-footer__grid { grid-template-columns: 1fr 1fr; } }
+
+    .chat-bubble { position: fixed; right: 20px; bottom: 20px; z-index: 40; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff; display: grid; place-items: center; box-shadow: 0 12px 30px -8px rgba(0, 0, 0, .35); }
+    .chat-bubble svg { width: 30px; height: 30px; }
+
+    @media (max-width: 640px) { .section { padding: 80px 0; } .closing { padding: 52px 24px; } .site-footer { padding-bottom: 96px; } }
+  </style>
+</head>
+<body>
+
+  <div class="notice">Same-day appointments across Dubai, 24 hours a day — message us to check the next free slot.</div>
+
+  <header class="masthead">
+    <div class="wrap masthead__row">
+      <a class="brand" href="#">
+        <span class="brand__mark">H</span>
+        <span class="brand__name">Halcyon<small>Mobile Spa · Dubai</small></span>
+      </a>
+      <nav class="mainnav" id="mainnav">
+        <a href="#treatments">Treatments</a>
+        <a href="#rates">Rates</a>
+        <a href="#how">How it works</a>
+        <a href="#coverage">Areas</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="masthead__actions">
+        <a class="masthead__phone" data-phone href="#">+971 50 000 0001</a>
+        <a class="button button--solid" data-whatsapp href="#">Book a session</a>
+        <button class="menu-toggle" aria-label="Menu" aria-expanded="false" id="menuToggle"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <span class="eyebrow">Home · Hotel · Villa</span>
+          <h1>A quiet hour of <em>massage</em>, without leaving your room.</h1>
+          <p class="hero__lead">Tell us where you are staying in Dubai and when suits you. A qualified therapist arrives with a folding table, fresh towels and oils, and leaves the space as tidy as they found it.</p>
+          <ul class="hero__points">
+            <li>Price and arrival window confirmed on WhatsApp before anyone sets off</li>
+            <li>Swedish, deep tissue, Thai, hot stone, aromatherapy and couples sessions</li>
+            <li>Hotels, serviced apartments, villas and family homes</li>
+          </ul>
+          <div class="hero__ctas">
+            <a class="button button--solid" data-whatsapp href="#">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+              Message us on WhatsApp
+            </a>
+            <a class="button button--ghost" href="#rates">See rates</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__photo"><img src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=900&q=72" alt="Massage table set up in a Dubai hotel room"></div>
+          <form class="planner" id="planner">
+            <h3>Plan your session</h3>
+            <label for="pTreatment">Treatment</label>
+            <select id="pTreatment">
+              <option>Swedish massage</option>
+              <option>Deep tissue massage</option>
+              <option>Thai massage</option>
+              <option>Hot stone massage</option>
+              <option>Aromatherapy massage</option>
+              <option>Couples massage</option>
+            </select>
+            <label for="pLength">Length</label>
+            <select id="pLength">
+              <option>60 minutes</option>
+              <option selected>90 minutes</option>
+              <option>120 minutes</option>
+            </select>
+            <label for="pPlace">Where</label>
+            <select id="pPlace">
+              <option>Hotel room</option>
+              <option>Apartment</option>
+              <option>Villa / house</option>
+            </select>
+            <button class="button button--clay" type="submit">Send request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="areas-strip">
+      <div class="wrap areas-strip__row">
+        <strong>Visiting today:</strong>
+        <span>Downtown</span><span>Business Bay</span><span>Dubai Marina</span><span>JBR</span><span>Palm Jumeirah</span><span>JLT</span><span>DIFC</span><span>Dubai Hills</span>
+      </div>
+    </div>
+
+    <section class="section section--deep" id="treatments">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Treatments</span>
+          <h2>Pick the pressure, we bring the rest</h2>
+          <p>Every session starts with a short chat about how you feel and which areas need attention, so the massage fits the day you have had.</p>
+        </div>
+        <div class="tgrid">
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=900&q=72" alt="Swedish massage" loading="lazy"><span class="tcard__tag">Most booked</span></div>
+            <div class="tcard__body">
+              <h3>Swedish massage</h3>
+              <span class="tcard__kicker">Gentle relaxation</span>
+              <p>Long, even strokes with light-to-medium pressure. A good first choice after a flight or a week of meetings.</p>
+              <div class="tcard__pills"><span>Light–medium</span><span>Oil</span><span>60 · 90 · 120</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="Swedish massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1542848284-8afa78a08ccb?auto=format&fit=crop&w=900&q=72" alt="Deep tissue massage" loading="lazy"></div>
+            <div class="tcard__body">
+              <h3>Deep tissue</h3>
+              <span class="tcard__kicker">Firm pressure</span>
+              <p>Slow, firm work on knotted shoulders, lower back and legs. Pressure is checked with you throughout.</p>
+              <div class="tcard__pills"><span>Firm</span><span>Targeted</span><span>60 · 90 · 120</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="Deep tissue massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1604881991720-f91add269bed?auto=format&fit=crop&w=900&q=72" alt="Thai massage" loading="lazy"></div>
+            <div class="tcard__body">
+              <h3>Thai stretch</h3>
+              <span class="tcard__kicker">Assisted stretch</span>
+              <p>Done on a padded mat, fully clothed and without oil. Rhythmic pressing and assisted stretches for stiff hips and backs.</p>
+              <div class="tcard__pills"><span>No oil</span><span>Clothed</span><span>60 · 90 · 120</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="Thai massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=900&q=72" alt="Hot stone massage" loading="lazy"><span class="tcard__tag">Warming</span></div>
+            <div class="tcard__body">
+              <h3>Hot stone</h3>
+              <span class="tcard__kicker">Warm stone therapy</span>
+              <p>Warm basalt stones glide with oil to loosen muscles chilled by air-conditioning. Calm, unhurried and deeply warming.</p>
+              <div class="tcard__pills"><span>Medium</span><span>Heated stones</span><span>90 · 120</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="Hot stone massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1620733723572-11c53f73a416?auto=format&fit=crop&w=900&q=72" alt="Aromatherapy massage" loading="lazy"></div>
+            <div class="tcard__body">
+              <h3>Aromatherapy</h3>
+              <span class="tcard__kicker">Essential oils</span>
+              <p>A gentle full-body massage with an essential-oil blend you choose on the day — lavender, eucalyptus or citrus.</p>
+              <div class="tcard__pills"><span>Gentle</span><span>Essential oils</span><span>60 · 90</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="Aromatherapy massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=72" alt="Couples massage" loading="lazy"><span class="tcard__tag">Two therapists</span></div>
+            <div class="tcard__body">
+              <h3>Couples session</h3>
+              <span class="tcard__kicker">Two therapists</span>
+              <p>Two therapists, two tables, side by side in your suite or living room. Each person picks their own treatment.</p>
+              <div class="tcard__pills"><span>Side by side</span><span>2 tables</span><span>60 · 90</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="Couples massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1617952986600-802f965dcdbc?auto=format&fit=crop&w=900&q=72" alt="Sports recovery massage" loading="lazy"></div>
+            <div class="tcard__body">
+              <h3>Sports recovery
+              <span class="tcard__kicker">Post-training</span></h3>
+              <p>Focused work on legs, hips and back after the gym, a run or a padel match.</p>
+              <div class="tcard__pills"><span>Medium–firm</span><span>60 · 90</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="Sports recovery massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=72" alt="In-room hotel massage" loading="lazy"><span class="tcard__tag">Hotels</span></div>
+            <div class="tcard__body">
+              <h3>In-room hotel visit
+              <span class="tcard__kicker">Any treatment</span></h3>
+              <p>Any treatment on the menu, set up in your hotel room or suite with reception access handled for you.</p>
+              <div class="tcard__pills"><span>Hotel</span><span>60 · 90 · 120</span></div>
+              <div class="tcard__foot"><span class="tcard__price">from <b>AED 000</b></span><a class="button button--solid" data-whatsapp data-service="In-room hotel massage" href="#"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="rates">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Rates</span>
+          <h2>Clear prices, agreed up front</h2>
+          <p>Travel within central Dubai is included. Outlying areas may carry a small surcharge, which we always mention before confirming.</p>
+        </div>
+        <div class="rates-scroll">
+          <table class="rates">
+            <thead><tr><th>Treatment</th><th>60 min</th><th>90 min</th><th>120 min</th></tr></thead>
+            <tbody>
+              <tr><th>Swedish</th><td>AED 000</td><td>AED 000</td><td>AED 000</td></tr>
+              <tr><th>Deep tissue</th><td>AED 000</td><td>AED 000</td><td>AED 000</td></tr>
+              <tr><th>Thai stretch</th><td>AED 000</td><td>AED 000</td><td>AED 000</td></tr>
+              <tr><th>Hot stone</th><td>—</td><td>AED 000</td><td>AED 000</td></tr>
+              <tr><th>Aromatherapy</th><td>AED 000</td><td>AED 000</td><td>—</td></tr>
+              <tr><th>Couples (per pair)</th><td>AED 000</td><td>AED 000</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="rates-note">Payment by card or cash at the end of the session. Corporate and hotel accounts can be invoiced.</p>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">How it works</span>
+          <h2>Three messages and you're booked</h2>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="step__num"></div><h3>Say what you'd like</h3><p>Treatment, length and a time window — or ask us to suggest one.</p></div>
+          <div class="step"><div class="step__num"></div><h3>Share the address</h3><p>Hotel name and room number, or building and apartment. We sort out reception access.</p></div>
+          <div class="step"><div class="step__num"></div><h3>Relax at home</h3><p>Your therapist sets up in around ten minutes and packs everything away afterwards.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mint">
+      <div class="wrap kit">
+        <div class="kit__photo"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=72" alt="Massage equipment and linens" loading="lazy"></div>
+        <div>
+          <span class="eyebrow">What arrives with your therapist</span>
+          <div class="section__head" style="margin-bottom:0"><h2>You only need a little floor space</h2></div>
+          <div class="kit__list">
+            <div class="kit__item"><h3><i>▭</i>Folding table</h3><p>Padded, height-adjusted and wiped down before every visit.</p></div>
+            <div class="kit__item"><h3><i>◌</i>Fresh linens</h3><p>Clean sheets and towels for each client, never reused between bookings.</p></div>
+            <div class="kit__item"><h3><i>◍</i>Oils &amp; balms</h3><p>Unscented by default, with aromatic blends if you prefer.</p></div>
+            <div class="kit__item"><h3><i>♪</i>Calm playlist</h3><p>Soft music from a small speaker — or silence, if you'd rather.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="coverage">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Coverage</span>
+          <h2>Where our therapists travel</h2>
+          <p>Not on the list? Send your location pin and we'll tell you the earliest arrival time.</p>
+        </div>
+        <div class="coverage">
+          <div class="coverage__box">
+            <h3>Hotels &amp; serviced apartments</h3>
+            <p>We work with reception and security so the therapist reaches your door without fuss.</p>
+            <ul><li>Downtown Dubai</li><li>Business Bay</li><li>DIFC</li><li>Dubai Marina</li><li>JBR</li><li>Palm Jumeirah</li><li>Al Barsha</li><li>Deira</li></ul>
+          </div>
+          <div class="coverage__box">
+            <h3>Homes &amp; villas</h3>
+            <p>Regular weekly or fortnightly visits are popular with residents — ask about recurring slots.</p>
+            <ul><li>Dubai Hills</li><li>Arabian Ranches</li><li>JVC</li><li>JLT</li><li>Jumeirah</li><li>Emirates Hills</li><li>Mirdif</li><li>Damac Hills</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Guest feedback</span>
+          <h2>From recent appointments</h2>
+        </div>
+        <div class="reviews">
+          <!-- Replace each block with a real review (text, first name, area) -->
+          <blockquote class="review"><div class="review__stars">★★★★★</div><p>[Customer review text]</p><footer>[Name] · [Area]</footer></blockquote>
+          <blockquote class="review"><div class="review__stars">★★★★★</div><p>[Customer review text]</p><footer>[Name] · [Area]</footer></blockquote>
+          <blockquote class="review"><div class="review__stars">★★★★★</div><p>[Customer review text]</p><footer>[Name] · [Area]</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="eyebrow">Questions</span>
+          <h2>Before you book</h2>
+        </div>
+        <div class="faq">
+          <details open><summary>How soon can someone arrive?</summary><p>In central areas the usual wait is under an hour once the booking is confirmed. For a specific evening time, booking a few hours ahead is the safest option.</p></details>
+          <details><summary>Will my hotel let the therapist up?</summary><p>Most hotels do. We ask for your room number and the name on the booking, then coordinate with reception. If your hotel has its own rules, tell us and we'll follow them.</p></details>
+          <details><summary>What do I need to prepare?</summary><p>Roughly two by three metres of clear floor space and access to a sink. Everything else — table, linens, oils — comes with the therapist.</p></details>
+          <details><summary>Which treatment should I choose?</summary><p>Swedish is the safe all-rounder, deep tissue suits stubborn tension, Thai is for those who want stretching without oil, and hot stone is the most soothing. We're happy to recommend one if you describe how you feel.</p></details>
+          <details><summary>Can I cancel or change the time?</summary><p>Yes. Let us know as early as possible on WhatsApp and we'll move or cancel the booking. Late cancellations once the therapist is on the way may incur a travel fee.</p></details>
+          <details><summary>How do I pay?</summary><p>Card or cash after the session. The total is the one we confirmed in the chat — no extras added at the door.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="closing">
+          <h2>Free tonight? So are we.</h2>
+          <p>Send a message with your area and preferred time, and we'll reply with the earliest slot and the exact price.</p>
+          <a class="button button--solid" data-whatsapp href="#">Check availability</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div>
+          <a class="brand" href="#"><span class="brand__mark">H</span><span class="brand__name">Halcyon<small>Mobile Spa · Dubai</small></span></a>
+          <p style="margin-top:16px;max-width:300px">Massage therapy delivered to homes, villas and hotel rooms across Dubai.</p>
+        </div>
+        <div><h4>Treatments</h4><ul><li><a href="#treatments">Swedish</a></li><li><a href="#treatments">Deep tissue</a></li><li><a href="#treatments">Thai stretch</a></li><li><a href="#treatments">Hot stone</a></li></ul></div>
+        <div><h4>Visit</h4><ul><li><a href="#coverage">Hotels</a></li><li><a href="#coverage">Homes &amp; villas</a></li><li><a href="#rates">Rates</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a data-phone href="#">+971 50 000 0001</a></li><li><a data-whatsapp href="#">WhatsApp</a></li><li>Open 24 hours</li></ul></div>
+      </div>
+      <div class="site-footer__base"><span>© <span id="year"></span> Halcyon Mobile Spa</span><span>Dubai, United Arab Emirates</span></div>
+    </div>
+  </footer>
+
+  <a class="chat-bubble" data-whatsapp href="#" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+  </a>
+
+  <script>
+    (function () {
+      var contact = {
+        whatsapp: "971500000001",
+        phone: "+971500000001",
+        phoneLabel: "+971 50 000 0001",
+        greeting: "Hello Halcyon, I would like to book a massage."
+      };
+
+      function waLink(text) {
+        return "https://wa.me/" + contact.whatsapp + "?text=" + encodeURIComponent(text || contact.greeting);
+      }
+
+      document.querySelectorAll("[data-whatsapp]").forEach(function (el) {
+        var service = el.getAttribute("data-service");
+        el.href = waLink(service ? "Hello Halcyon, I would like to book: " + service + "." : null);
+        el.target = "_blank";
+        el.rel = "noopener";
+      });
+      document.querySelectorAll("[data-phone]").forEach(function (el) {
+        el.href = "tel:" + contact.phone;
+        el.textContent = contact.phoneLabel;
+      });
+
+      document.getElementById("planner").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var msg = "Hello Halcyon, I would like to book a " + document.getElementById("pTreatment").value.toLowerCase() +
+          " (" + document.getElementById("pLength").value + ") at my " + document.getElementById("pPlace").value.toLowerCase() + ".";
+        window.open(waLink(msg), "_blank", "noopener");
+      });
+
+      var toggle = document.getElementById("menuToggle"), nav = document.getElementById("mainnav");
+      toggle.addEventListener("click", function () {
+        var open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", open);
+      });
+      nav.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { nav.classList.remove("is-open"); }); });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
