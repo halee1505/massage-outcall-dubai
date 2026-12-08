@@ -62,14 +62,25 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
 }
 
 /* hero */
-#welcome{text-align:center;padding:90px 0 0;overflow:hidden;background:radial-gradient(60% 55% at 50% 0%,rgba(201,168,118,.18),transparent 70%),#0F0F0F !important;color:rgba(255,255,255,.75)}
-#welcome .label{color:var(--c-terra)}
-#welcome h1{font-size:clamp(2.8rem,6.6vw,5.4rem);max-width:920px;margin:16px auto 0;background:var(--c-gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-#welcome .sub{max-width:620px;margin:22px auto 34px;font-size:1.15rem}
-#welcome .btns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-#welcome .arch{width:min(520px,86%);margin:64px auto 0;border-radius:400px 400px 0 0;overflow:hidden;border:1px solid rgba(201,168,118,.45);border-bottom:0;padding:10px 10px 0;aspect-ratio:5/6}
-#welcome .arch img{border-radius:400px 400px 0 0}
-#welcome .arch img{width:100%;height:100%;object-fit:cover}
+#welcome{padding:84px 0 76px;overflow:hidden;background:radial-gradient(55% 70% at 85% 30%,rgba(201,168,118,.16),transparent 70%),radial-gradient(40% 50% at 0% 100%,rgba(201,168,118,.08),transparent 70%),#0F0F0F !important;color:rgba(255,255,255,.75)}
+#welcome .inner{max-width:1240px;display:grid;grid-template-columns:1.02fr 1fr;gap:64px;align-items:center}
+#welcome .label{color:var(--c-terra);display:flex;align-items:center;gap:14px}
+#welcome .label::before{content:"";width:38px;height:1px;background:var(--c-terra)}
+#welcome h1{font-size:clamp(2.6rem,4.7vw,4.5rem);line-height:1.08;margin:22px 0 0;background:var(--c-gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+#welcome .sub{max-width:520px;margin:24px 0 34px;font-size:1.08rem;line-height:1.75}
+#welcome .btns{display:flex;gap:14px;flex-wrap:wrap}
+#welcome .menu-peek{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:46px;padding-top:26px;border-top:1px solid rgba(201,168,118,.2);font-size:.86rem}
+#welcome .menu-peek li{display:flex;align-items:baseline;gap:8px;color:rgba(255,255,255,.62)}
+#welcome .menu-peek b{font:400 1.05rem/1 var(--f-head);color:#F1E4CC}
+#welcome .mosaic{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:min(620px,74vh);min-height:460px;position:relative}
+#welcome .mosaic::before{content:"";position:absolute;inset:-18px 40% 46% -18px;border:1px solid rgba(201,168,118,.35);border-radius:4px;pointer-events:none}
+#welcome .mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:#1a1a1a}
+#welcome .mosaic figure:first-child{grid-row:1/3}
+#welcome .mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s ease}
+#welcome .mosaic figure:hover img{transform:scale(1.04)}
+#welcome .mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.72));font:600 .66rem/1 var(--f-body);letter-spacing:.24em;text-transform:uppercase;color:#E8D5B0}
+@media(max-width:900px){#welcome{padding:56px 0 48px}#welcome .inner{grid-template-columns:1fr;gap:44px}#welcome .mosaic{height:auto;min-height:0;aspect-ratio:1/1.02}#welcome .mosaic::before{inset:-10px 36% 50% -10px}}
+@media(max-width:560px){#welcome h1{font-size:2.45rem}#welcome .sub{font-size:1rem}#welcome .menu-peek{margin-top:34px;gap:10px 20px}#welcome .mosaic{gap:10px}#welcome .mosaic figcaption{padding:26px 10px 10px;font-size:.56rem;letter-spacing:.18em}}
 .facts{background:var(--c-olive);color:rgba(255,255,255,.7);border-top:1px solid rgba(201,168,118,.25)}
 .facts li strong{color:var(--c-terra)}
 .facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
@@ -211,14 +222,25 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
 
 <section id="welcome" class="pattern">
   <div class="inner">
-    <p class="label">Massage at home · Dubai</p>
-    <h1>The calm of a spa, brought to your own doorstep</h1>
-    <p class="sub">Experienced therapists travel to your villa, apartment or hotel across Dubai with everything needed for a proper treatment. You choose the massage — we take care of the rest.</p>
-    <div class="btns">
-      <a class="cta gold js-book" href="#">Book on WhatsApp</a>
-      <a class="cta glass" href="#menu">Browse treatments</a>
+    <div class="copy">
+      <p class="label">Massage at home · Dubai</p>
+      <h1>The calm of a spa, brought to your own doorstep</h1>
+      <p class="sub">Experienced therapists travel to your villa, apartment or hotel across Dubai with everything needed for a proper treatment. You choose the massage — we take care of the rest.</p>
+      <div class="btns">
+        <a class="cta gold js-book" href="#">Book on WhatsApp</a>
+        <a class="cta glass" href="#menu">Browse treatments</a>
+      </div>
+      <ul class="menu-peek">
+        <li><b>60</b>min relaxing</li>
+        <li><b>90</b>min deep tissue</li>
+        <li><b>2</b>therapists for couples</li>
+      </ul>
     </div>
-    <div class="arch"><img src="https://images.unsplash.com/photo-1598901986949-f593ff2a31a6?auto=format&fit=crop&w=800&q=70" alt="Therapist preparing a massage at a Dubai villa"></div>
+    <div class="mosaic">
+      <figure><img src="media/sahra-05.jpg" alt="Warm basalt stones, towels and candles"><figcaption>Warm stone ritual</figcaption></figure>
+      <figure><img src="media/sahra-09.jpg" alt="Therapist giving a back massage"><figcaption>Relaxing massage</figcaption></figure>
+      <figure><img src="media/sahra-01.jpg" alt="Aromatherapy oils and diffuser"><figcaption>Aromatherapy</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -249,7 +271,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
     </header>
     <div class="offers">
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?auto=format&fit=crop&w=800&q=70" alt="Relaxing Massage" loading="lazy"><span class="offer-badge">Most loved</span>
+        <div class="offer-pic"><img src="media/sahra-09.jpg" alt="Relaxing Massage" loading="lazy"><span class="offer-badge">Most loved</span>
           <div class="offer-cap"><small>Swedish</small><h3>Relaxing Massage</h3><span>60 / 90 min</span></div>
         </div>
         <div class="offer-body">
@@ -259,7 +281,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
         </div>
       </article>
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=70" alt="Deep Tissue" loading="lazy">
+        <div class="offer-pic"><img src="media/sahra-04.jpg" alt="Deep Tissue" loading="lazy">
           <div class="offer-cap"><small>Therapeutic</small><h3>Deep Tissue</h3><span>60 / 90 min</span></div>
         </div>
         <div class="offer-body">
@@ -269,7 +291,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
         </div>
       </article>
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=70" alt="Thai Stretch" loading="lazy">
+        <div class="offer-pic"><img src="media/sahra-02.jpg" alt="Thai Stretch" loading="lazy">
           <div class="offer-cap"><small>No oil</small><h3>Thai Stretch</h3><span>60 / 90 min</span></div>
         </div>
         <div class="offer-body">
@@ -279,7 +301,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
         </div>
       </article>
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=800&q=70" alt="Warm Stone Ritual" loading="lazy"><span class="offer-badge">Signature</span>
+        <div class="offer-pic"><img src="media/sahra-05.jpg" alt="Warm Stone Ritual" loading="lazy"><span class="offer-badge">Signature</span>
           <div class="offer-cap"><small>Signature</small><h3>Warm Stone Ritual</h3><span>90 / 120 min</span></div>
         </div>
         <div class="offer-body">
@@ -289,7 +311,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
         </div>
       </article>
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=70" alt="Aromatherapy" loading="lazy">
+        <div class="offer-pic"><img src="media/sahra-01.jpg" alt="Aromatherapy" loading="lazy">
           <div class="offer-cap"><small>Essential oils</small><h3>Aromatherapy</h3><span>60 / 90 min</span></div>
         </div>
         <div class="offer-body">
@@ -299,7 +321,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
         </div>
       </article>
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1617952986600-802f965dcdbc?auto=format&fit=crop&w=800&q=70" alt="Sports Recovery" loading="lazy">
+        <div class="offer-pic"><img src="media/sahra-03.jpg" alt="Sports Recovery" loading="lazy">
           <div class="offer-cap"><small>Active</small><h3>Sports Recovery</h3><span>60 / 90 min</span></div>
         </div>
         <div class="offer-body">
@@ -309,7 +331,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
         </div>
       </article>
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=70" alt="Side-by-Side for Two" loading="lazy"><span class="offer-badge">For two</span>
+        <div class="offer-pic"><img src="media/sahra-06.jpg" alt="Side-by-Side for Two" loading="lazy"><span class="offer-badge">For two</span>
           <div class="offer-cap"><small>Couples</small><h3>Side-by-Side for Two</h3><span>60 / 90 min</span></div>
         </div>
         <div class="offer-body">
@@ -319,7 +341,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
         </div>
       </article>
       <article class="offer">
-        <div class="offer-pic"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=70" alt="Hotel Room Visit" loading="lazy"><span class="offer-badge">Hotels</span>
+        <div class="offer-pic"><img src="media/sahra-08.jpg" alt="Hotel Room Visit" loading="lazy"><span class="offer-badge">Hotels</span>
           <div class="offer-cap"><small>In-room</small><h3>Hotel Room Visit</h3><span>60 / 90 / 120 min</span></div>
         </div>
         <div class="offer-body">
@@ -339,14 +361,14 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
       <p>Tap your area to start a booking. If you don't see it, send us a location pin — we cover the whole city.</p>
     </div>
     <div class="tiles">
-      <a class="tile js-book" data-what="a massage in Dubai Marina" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=70" alt="Dubai Marina" loading="lazy"></div><div class="txt"><h4>Dubai Marina</h4><span>Book here →</span></div></a>
-      <a class="tile js-book" data-what="a massage in Downtown Dubai" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=800&q=70" alt="Downtown Dubai" loading="lazy"></div><div class="txt"><h4>Downtown</h4><span>Book here →</span></div></a>
-      <a class="tile js-book" data-what="a massage on Palm Jumeirah" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=800&q=70" alt="Palm Jumeirah" loading="lazy"></div><div class="txt"><h4>Palm Jumeirah</h4><span>Book here →</span></div></a>
-      <a class="tile js-book" data-what="a massage in Business Bay" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1532926381893-7542290edf1d?auto=format&fit=crop&w=800&q=70" alt="Business Bay" loading="lazy"></div><div class="txt"><h4>Business Bay</h4><span>Book here →</span></div></a>
-      <a class="tile js-book" data-what="a massage in JBR" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=800&q=70" alt="JBR" loading="lazy"></div><div class="txt"><h4>JBR</h4><span>Book here →</span></div></a>
-      <a class="tile js-book" data-what="a massage in JVC" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1583416750470-965b2707b355?auto=format&fit=crop&w=800&q=70" alt="Jumeirah Village Circle" loading="lazy"></div><div class="txt"><h4>JVC</h4><span>Book here →</span></div></a>
-      <a class="tile js-book" data-what="a massage in Dubai Hills" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=800&q=70" alt="Dubai Hills" loading="lazy"></div><div class="txt"><h4>Dubai Hills</h4><span>Book here →</span></div></a>
-      <a class="tile js-book" data-what="a massage in Arabian Ranches" href="#"><div class="ph"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=70" alt="Arabian Ranches" loading="lazy"></div><div class="txt"><h4>Arabian Ranches</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage in Dubai Marina" href="#"><div class="ph"><img src="media/sahra-06.jpg" alt="Dubai Marina" loading="lazy"></div><div class="txt"><h4>Dubai Marina</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage in Downtown Dubai" href="#"><div class="ph"><img src="media/sahra-05.jpg" alt="Downtown Dubai" loading="lazy"></div><div class="txt"><h4>Downtown</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage on Palm Jumeirah" href="#"><div class="ph"><img src="media/sahra-08.jpg" alt="Palm Jumeirah" loading="lazy"></div><div class="txt"><h4>Palm Jumeirah</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage in Business Bay" href="#"><div class="ph"><img src="media/sahra-01.jpg" alt="Business Bay" loading="lazy"></div><div class="txt"><h4>Business Bay</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage in JBR" href="#"><div class="ph"><img src="media/sahra-09.jpg" alt="JBR" loading="lazy"></div><div class="txt"><h4>JBR</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage in JVC" href="#"><div class="ph"><img src="media/sahra-03.jpg" alt="Jumeirah Village Circle" loading="lazy"></div><div class="txt"><h4>JVC</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage in Dubai Hills" href="#"><div class="ph"><img src="media/sahra-04.jpg" alt="Dubai Hills" loading="lazy"></div><div class="txt"><h4>Dubai Hills</h4><span>Book here →</span></div></a>
+      <a class="tile js-book" data-what="a massage in Arabian Ranches" href="#"><div class="ph"><img src="media/sahra-02.jpg" alt="Arabian Ranches" loading="lazy"></div><div class="txt"><h4>Arabian Ranches</h4><span>Book here →</span></div></a>
     </div>
   </div>
 </section>
@@ -430,7 +452,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
   <div class="inner">
     <div class="cols">
       <div><b>SAHRA</b><p style="margin-top:10px;max-width:280px">Home and hotel massage across Dubai, every day of the week.</p></div>
-      <div><p><strong>Call</strong><br><a class="js-tel" href="#">+971 50 000 0002</a></p></div>
+      <div><p><strong>Call</strong><br><a class="js-tel" href="#">+971 55 911 0574</a></p></div>
       <div><p><strong>Hours</strong><br>Daily, early until late</p></div>
       <div><p><strong>Based in</strong><br>Dubai, UAE</p></div>
     </div>
@@ -441,7 +463,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
 <a class="wa-float js-book" href="#"><i>✆</i>Chat with us</a>
 
 <script>
-var SAHRA = { wa: '971500000002', tel: '+971500000002', telText: '+971 50 000 0002' };
+var SAHRA = { wa: '971559110574', tel: '+971559110574', telText: '+971 55 911 0574' };
 
 document.querySelectorAll('.js-book').forEach(function (link) {
   var item = link.dataset.what;

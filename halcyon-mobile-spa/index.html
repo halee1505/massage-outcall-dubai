@@ -19,7 +19,7 @@
     "@type": "HealthAndBeautyBusiness",
     "name": "Halcyon Mobile Spa",
     "areaServed": "Dubai",
-    "telephone": "+971500000001",
+    "telephone": "+971544291789",
     "openingHours": "Mo-Su 00:00-23:59",
     "priceRange": "AED"
   }
@@ -132,6 +132,33 @@
     @media (max-width: 960px) {
       .hero__grid { grid-template-columns: 1fr; }
       .planner { position: relative; left: auto; bottom: auto; z-index: 2; width: auto; margin-top: -60px; margin-inline: 16px; }
+    }
+
+    /* mobile first view: photo on top, short headline, CTA above the fold */
+    .notice__short { display: none; }
+    @media (max-width: 640px) {
+      .notice { font-size: 11.5px; padding: 8px 16px; }
+      .notice__long { display: none; }
+      .notice__short { display: inline; }
+      .masthead__row { height: 64px; }
+      .mainnav.is-open { top: 64px; }
+      .brand__mark { width: 36px; height: 36px; font-size: 18px; }
+      .brand__name { font-size: 20px; }
+
+      .hero { padding: 0 0 56px; }
+      .hero__grid { gap: 0; }
+      .hero__visual { display: contents; }
+      .hero__photo { order: -1; position: relative; margin-inline: -20px; aspect-ratio: auto; height: 38vh; min-height: 240px; max-height: 340px; box-shadow: none; }
+      .hero__photo img { object-position: center 60%; }
+      .hero__photo { -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 100%); mask-image: linear-gradient(to bottom, #000 62%, transparent 100%); }
+      .hero__grid > div:first-child { position: relative; z-index: 1; margin-top: -6px; display: flex; flex-direction: column; }
+      .hero .eyebrow { align-self: flex-start; }
+      .hero h1 { font-size: 34px; line-height: 1.1; margin: 12px 0 14px; }
+      .hero__lead { font-size: 16px; line-height: 1.55; }
+      .hero__ctas { margin-top: 22px; flex-direction: column; gap: 10px; }
+      .hero__ctas .button { width: 100%; padding: 17px 20px; }
+      .hero__points { order: 1; margin: 26px 0 0; font-size: 15px; gap: 10px; }
+      .planner { order: 2; margin: 32px 0 0; border-top-width: 3px; box-shadow: 0 20px 40px -30px rgba(23, 59, 60, .5); }
     }
 
     /* areas strip */
@@ -265,7 +292,7 @@
 </head>
 <body>
 
-  <div class="notice">Same-day appointments across Dubai, 24 hours a day — message us to check the next free slot.</div>
+  <div class="notice"><span class="notice__long">Same-day appointments across Dubai, 24 hours a day — message us to check the next free slot.</span><span class="notice__short">Same-day visits · 24/7 across Dubai</span></div>
 
   <header class="masthead">
     <div class="wrap masthead__row">
@@ -281,7 +308,7 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="masthead__actions">
-        <a class="masthead__phone" data-phone href="#">+971 50 000 0001</a>
+        <a class="masthead__phone" data-phone href="#">+971 54 429 1789</a>
         <a class="button button--solid" data-whatsapp href="#">Book a session</a>
         <button class="menu-toggle" aria-label="Menu" aria-expanded="false" id="menuToggle"><span></span><span></span></button>
       </div>
@@ -310,7 +337,7 @@
         </div>
 
         <div class="hero__visual">
-          <div class="hero__photo"><img src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=900&q=72" alt="Massage table set up in a Dubai hotel room"></div>
+          <div class="hero__photo"><img src="images/suite.jpg" alt="Massage table set up in a Dubai hotel room"></div>
           <form class="planner" id="planner">
             <h3>Plan your session</h3>
             <label for="pTreatment">Treatment</label>
@@ -356,7 +383,7 @@
         </div>
         <div class="tgrid">
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=900&q=72" alt="Swedish massage" loading="lazy"><span class="tcard__tag">Most booked</span></div>
+            <div class="tcard__media"><img src="images/back.jpg" alt="Swedish massage" loading="lazy"><span class="tcard__tag">Most booked</span></div>
             <div class="tcard__body">
               <h3>Swedish massage</h3>
               <span class="tcard__kicker">Gentle relaxation</span>
@@ -366,7 +393,7 @@
             </div>
           </article>
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1542848284-8afa78a08ccb?auto=format&fit=crop&w=900&q=72" alt="Deep tissue massage" loading="lazy"></div>
+            <div class="tcard__media"><img src="images/shoulders.jpg" alt="Deep tissue massage" loading="lazy"></div>
             <div class="tcard__body">
               <h3>Deep tissue</h3>
               <span class="tcard__kicker">Firm pressure</span>
@@ -376,7 +403,7 @@
             </div>
           </article>
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1604881991720-f91add269bed?auto=format&fit=crop&w=900&q=72" alt="Thai massage" loading="lazy"></div>
+            <div class="tcard__media"><img src="images/hands.jpg" alt="Thai massage" loading="lazy"></div>
             <div class="tcard__body">
               <h3>Thai stretch</h3>
               <span class="tcard__kicker">Assisted stretch</span>
@@ -386,7 +413,7 @@
             </div>
           </article>
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=900&q=72" alt="Hot stone massage" loading="lazy"><span class="tcard__tag">Warming</span></div>
+            <div class="tcard__media"><img src="images/stones.jpg" alt="Hot stone massage" loading="lazy"><span class="tcard__tag">Warming</span></div>
             <div class="tcard__body">
               <h3>Hot stone</h3>
               <span class="tcard__kicker">Warm stone therapy</span>
@@ -396,7 +423,7 @@
             </div>
           </article>
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1620733723572-11c53f73a416?auto=format&fit=crop&w=900&q=72" alt="Aromatherapy massage" loading="lazy"></div>
+            <div class="tcard__media"><img src="images/oils.jpg" alt="Aromatherapy massage" loading="lazy"></div>
             <div class="tcard__body">
               <h3>Aromatherapy</h3>
               <span class="tcard__kicker">Essential oils</span>
@@ -406,7 +433,7 @@
             </div>
           </article>
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=72" alt="Couples massage" loading="lazy"><span class="tcard__tag">Two therapists</span></div>
+            <div class="tcard__media"><img src="images/candles.jpg" alt="Couples massage" loading="lazy"><span class="tcard__tag">Two therapists</span></div>
             <div class="tcard__body">
               <h3>Couples session</h3>
               <span class="tcard__kicker">Two therapists</span>
@@ -417,7 +444,7 @@
           </article>
 
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1617952986600-802f965dcdbc?auto=format&fit=crop&w=900&q=72" alt="Sports recovery massage" loading="lazy"></div>
+            <div class="tcard__media"><img src="images/feet.jpg" alt="Sports recovery massage" loading="lazy"></div>
             <div class="tcard__body">
               <h3>Sports recovery
               <span class="tcard__kicker">Post-training</span></h3>
@@ -427,7 +454,7 @@
             </div>
           </article>
           <article class="tcard">
-            <div class="tcard__media"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=72" alt="In-room hotel massage" loading="lazy"><span class="tcard__tag">Hotels</span></div>
+            <div class="tcard__media"><img src="images/towel.jpg" alt="In-room hotel massage" loading="lazy"><span class="tcard__tag">Hotels</span></div>
             <div class="tcard__body">
               <h3>In-room hotel visit
               <span class="tcard__kicker">Any treatment</span></h3>
@@ -480,7 +507,7 @@
 
     <section class="section section--mint">
       <div class="wrap kit">
-        <div class="kit__photo"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=72" alt="Massage equipment and linens" loading="lazy"></div>
+        <div class="kit__photo"><img src="images/stones.jpg" alt="Massage equipment and linens" loading="lazy"></div>
         <div>
           <span class="eyebrow">What arrives with your therapist</span>
           <div class="section__head" style="margin-bottom:0"><h2>You only need a little floor space</h2></div>
@@ -568,7 +595,7 @@
         </div>
         <div><h4>Treatments</h4><ul><li><a href="#treatments">Swedish</a></li><li><a href="#treatments">Deep tissue</a></li><li><a href="#treatments">Thai stretch</a></li><li><a href="#treatments">Hot stone</a></li></ul></div>
         <div><h4>Visit</h4><ul><li><a href="#coverage">Hotels</a></li><li><a href="#coverage">Homes &amp; villas</a></li><li><a href="#rates">Rates</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-        <div><h4>Contact</h4><ul><li><a data-phone href="#">+971 50 000 0001</a></li><li><a data-whatsapp href="#">WhatsApp</a></li><li>Open 24 hours</li></ul></div>
+        <div><h4>Contact</h4><ul><li><a data-phone href="#">+971 54 429 1789</a></li><li><a data-whatsapp href="#">WhatsApp</a></li><li>Open 24 hours</li></ul></div>
       </div>
       <div class="site-footer__base"><span>© <span id="year"></span> Halcyon Mobile Spa</span><span>Dubai, United Arab Emirates</span></div>
     </div>
@@ -581,9 +608,9 @@
   <script>
     (function () {
       var contact = {
-        whatsapp: "971500000001",
-        phone: "+971500000001",
-        phoneLabel: "+971 50 000 0001",
+        whatsapp: "971544291789",
+        phone: "+971544291789",
+        phoneLabel: "+971 54 429 1789",
         greeting: "Hello Halcyon, I would like to book a massage."
       };
 

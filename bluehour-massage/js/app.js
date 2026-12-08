@@ -1,9 +1,9 @@
 "use strict";
 
 const settings = {
-  waNumber: "971500000004",
-  telNumber: "+971500000004",
-  telDisplay: "+971 50 000 0004",
+  waNumber: "971569275186",
+  telNumber: "+971569275186",
+  telDisplay: "+971 56 927 5186",
   opener: "Good evening Blue Hour,"
 };
 
@@ -30,10 +30,19 @@ document.querySelectorAll("[data-tel]").forEach((el) => {
 });
 document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 
-/* Mobile nav */
+/* Header: hairline after scrolling, drop-down menu on small screens */
+const header = document.getElementById("top");
 const nav = document.getElementById("siteNav");
-document.getElementById("navToggle").addEventListener("click", () => nav.classList.toggle("open"));
-nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => nav.classList.remove("open")));
+const toggle = document.getElementById("navToggle");
+const setNav = (open) => {
+  header.classList.toggle("nav-open", open);
+  toggle.setAttribute("aria-expanded", String(open));
+};
+toggle.addEventListener("click", () => setNav(!header.classList.contains("nav-open")));
+nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setNav(false)));
+const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 20);
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
 
 /* Time-slot request card */
 const slotButtons = [...document.querySelectorAll("#slots button")];
@@ -50,26 +59,4 @@ document.getElementById("slotSend").addEventListener("click", () => {
   const when = /^\d/.test(time) ? `at ${time}` : time.toLowerCase() === "asap" ? "as soon as possible" : "later tonight";
   const msg = `${settings.opener} I'd like to request ${treatment.toLowerCase()} ${when}${area ? ` in ${area}` : ""}.`;
   window.open(buildChatUrl(msg), "_blank", "noopener");
-});
-
-/* Hotel / resident tabs */
-const tabs = document.querySelectorAll("[data-tab]");
-tabs.forEach((tab) =>
-  tab.addEventListener("click", () => {
-    tabs.forEach((t) => {
-      const active = t === tab;
-      t.classList.toggle("is-active", active);
-      t.setAttribute("aria-selected", String(active));
-      document.getElementById(`panel-${t.dataset.tab}`).classList.toggle("is-active", active);
-    });
-  })
-);
-
-/* FAQ accordion */
-document.querySelectorAll(".answer").forEach((item) => {
-  const body = item.querySelector(".answer__a");
-  item.querySelector(".answer__q").addEventListener("click", () => {
-    const open = item.classList.toggle("open");
-    body.style.maxHeight = open ? `${body.scrollHeight}px` : "0";
-  });
 });
