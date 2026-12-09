@@ -4,7 +4,7 @@ const settings = {
   waNumber: "971569275186",
   telNumber: "+971569275186",
   telDisplay: "+971 56 927 5186",
-  opener: "Good evening Blue Hour,"
+  opener: "Good evening Outcall Massage Dubai Luxury,"
 };
 
 const buildChatUrl = (message) =>
