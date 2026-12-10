@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+<defs>
+<style>@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&amp;family=Jost:wght@400;500&amp;display=swap');</style>
+
+</defs>
+<rect width="640" height="160" fill="#0C1120"/>
+<g transform="translate(20 20) scale(1)"><linearGradient id="orbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1022"/><stop offset=".62" stop-color="#1B2A4A"/><stop offset="1" stop-color="#C8A46E"/></linearGradient>
+<circle cx="60" cy="60" r="44" fill="url(#orbg)"/>
+<circle cx="60" cy="60" r="44" fill="none" stroke="#E6C994" stroke-width="1.2"/>
+<line x1="20" y1="76" x2="100" y2="76" stroke="#E6C994" stroke-width="1.2"/>
+<path d="M44 76 A16 16 0 0 1 76 76Z" fill="#E6C994"/></g>
+<text x="156" y="82" font-family="'Bodoni Moda',serif" font-style="italic" font-weight="500" font-size="36" fill="#F2EADF">Outcall Massage Dubai</text>
+<text x="158" y="114" font-family="Jost,sans-serif" font-weight="400" font-size="12" letter-spacing="7" fill="#C8A46E">LUXURY · EVENING TO LATE</text>
+</svg>

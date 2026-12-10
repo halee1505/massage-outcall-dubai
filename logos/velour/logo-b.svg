@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+<defs>
+<style>@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Montserrat:wght@300;400&amp;display=swap');</style>
+
+</defs>
+<rect width="640" height="160" fill="#F5EFE6"/>
+<g transform="translate(20 20) scale(1)"><path d="M60 8 L112 60 L60 112 L8 60Z" fill="none" stroke="#B8893F" stroke-width="1.6"/>
+<path d="M60 18 L102 60 L60 102 L18 60Z" fill="none" stroke="#B8893F" stroke-width=".7"/>
+<text x="60" y="68" text-anchor="middle" font-family="Cinzel,serif" font-weight="600" font-size="22" letter-spacing="1" fill="#064E3B">DOM</text></g>
+<text x="154" y="80" font-family="Cinzel,serif" font-weight="600" font-size="34" letter-spacing="2" fill="#064E3B">Dubai Outcall Massage</text>
+<text x="156" y="112" font-family="Montserrat,sans-serif" font-weight="400" font-size="12" letter-spacing="6" fill="#9A7536">HOTEL · VILLA · RESIDENCE</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+<defs>
+<style>@import url('https://fonts.googleapis.com/css2?family=Prata&amp;family=Inter:wght@400;500&amp;display=swap');</style>
+
+</defs>
+<rect width="640" height="160" fill="#F8F8F8"/>
+<g transform="translate(20 20) scale(1)"><clipPath id="arch"><path d="M18 102 V58 A42 42 0 0 1 102 58 V102Z"/></clipPath>
+<path d="M18 102 V58 A42 42 0 0 1 102 58 V102Z" fill="none" stroke="#A98A57" stroke-width="1.6"/>
+<g clip-path="url(#arch)">
+<circle cx="60" cy="66" r="17" fill="#C9A876"/>
+<path d="M10 84 C32 68 50 70 66 80 C80 88 94 84 112 72 V110 H10Z" fill="#1A1A1A"/>
+<path d="M10 96 C36 84 60 90 80 96 C92 99 102 96 112 90 V110 H10Z" fill="#1A1A1A" opacity=".55"/>
+</g></g>
+<text x="156" y="84" font-family="Prata,serif" font-size="40" fill="#1A1A1A">Outcall Dubai</text>
+<text x="158" y="114" font-family="Inter,sans-serif" font-weight="500" font-size="13" letter-spacing="5" fill="#A98A57">MASSAGE · HOME WELLNESS</text>
+</svg>

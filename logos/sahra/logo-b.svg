@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+<defs>
+<style>@import url('https://fonts.googleapis.com/css2?family=Prata&amp;family=Inter:wght@400;500&amp;display=swap');</style>
+
+</defs>
+<rect width="640" height="160" fill="#1A1A1A"/>
+<g transform="translate(20 20) scale(1)"><path d="M24 104 V56 C24 34 40 20 60 14 C80 20 96 34 96 56 V104Z" fill="none" stroke="#C9A876" stroke-width="1.6"/>
+<path d="M32 104 V58 C32 40 44 28 60 23 C76 28 88 40 88 58 V104" fill="none" stroke="#C9A876" stroke-width=".7" opacity=".7"/>
+<polygon points="60.00,48.00 62.10,56.92 69.90,52.10 65.08,59.90 74.00,62.00 65.08,64.10 69.90,71.90 62.10,67.08 60.00,76.00 57.90,67.08 50.10,71.90 54.92,64.10 46.00,62.00 54.92,59.90 50.10,52.10 57.90,56.92" fill="#C9A876"/>
+<line x1="38" y1="88" x2="82" y2="88" stroke="#C9A876" stroke-width="1" opacity=".8"/></g>
+<text x="150" y="82" font-family="Prata,serif" font-size="36" fill="#E9E3D8">Outcall Dubai Massage</text>
+<text x="152" y="112" font-family="Inter,sans-serif" font-weight="400" font-size="12" letter-spacing="6" fill="#C9A876">HOME WELLNESS · DUBAI</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&amp;family=Manrope:wght@500;600&amp;display=swap');</style>
+
+</defs>
+<rect width="512" height="512" rx="96" fill="#F7F8F4"/>
+<g transform="translate(64 64) scale(3.2)"><circle cx="60" cy="60" r="46" fill="none" stroke="#B08D57" stroke-width="1.6"/>
+<circle cx="60" cy="60" r="41" fill="none" stroke="#B08D57" stroke-width=".6" opacity=".7"/>
+<path d="M60 84 C49 73 49 50 60 34 C71 50 71 73 60 84Z" fill="#B08D57"/>
+<path d="M60 84 C44 82 33 70 31 54 C45 56 56 66 60 84Z" fill="none" stroke="#173B3C" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M60 84 C76 82 87 70 89 54 C75 56 64 66 60 84Z" fill="none" stroke="#173B3C" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M40 88 Q60 95 80 88" fill="none" stroke="#173B3C" stroke-width="1.6" stroke-linecap="round"/></g>
+</svg>

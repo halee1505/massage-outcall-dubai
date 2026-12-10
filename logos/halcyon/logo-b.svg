@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+<defs>
+<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&amp;family=Manrope:wght@500;600&amp;display=swap');</style>
+
+</defs>
+<rect width="640" height="160" fill="#173B3C"/>
+<g transform="translate(20 20) scale(1)"><circle cx="60" cy="60" r="46" fill="none" stroke="#B08D57" stroke-width="1.4"/>
+<circle cx="60" cy="60" r="40" fill="none" stroke="#B08D57" stroke-width=".6"/>
+<text x="60" y="78" text-anchor="middle" font-family="'Playfair Display',serif" font-style="italic" font-weight="500" font-size="54" fill="#F7F8F4">M</text></g>
+<text x="156" y="78" font-family="'Playfair Display',serif" font-weight="500" font-size="36" fill="#F7F8F4">Massage Dubai Outcall</text>
+<text x="157" y="114" font-family="'Playfair Display',serif" font-style="italic" font-weight="500" font-size="26" fill="#D2B27C">Luxury</text>
+<line x1="252" y1="105" x2="470" y2="105" stroke="#B08D57" stroke-width="1" opacity=".6"/>
+</svg>
