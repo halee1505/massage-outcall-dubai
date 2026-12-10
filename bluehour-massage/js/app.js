@@ -1,9 +1,9 @@
 "use strict";
 
 const settings = {
-  waNumber: "971569275186",
-  telNumber: "+971569275186",
-  telDisplay: "+971 56 927 5186",
+  waNumber: "971559110574",
+  telNumber: "+971559110574",
+  telDisplay: "+971 55 911 0574",
   opener: "Good evening Outcall Massage Dubai Luxury,"
 };
 
