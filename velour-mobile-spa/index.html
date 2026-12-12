@@ -389,12 +389,17 @@
 
 <script>
   const VELOUR = Object.freeze({ number: '971544291789', tel: '+971544291789', label: '+971 54 429 1789' });
+  const VELOUR_GREETINGS = [
+    "Hi, I’d like to book a massage appointment for now.",
+    "Hello, is there anyone available for a massage service right now?",
+    "Hello, I would like to book a massage appointment for right now."
+  ];
 
   document.addEventListener('click', (ev) => {
     const trigger = ev.target.closest('.wa');
     if (!trigger) return;
     const url = new URL('https://wa.me/' + VELOUR.number);
-    url.searchParams.set('text', trigger.dataset.msg || 'Hello Dubai Outcall Massage!');
+    url.searchParams.set('text', VELOUR_GREETINGS[Math.floor(Math.random() * VELOUR_GREETINGS.length)]);
     window.open(url.toString(), '_blank', 'noopener');
   });
 

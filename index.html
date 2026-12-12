@@ -622,12 +622,19 @@
 <script>
   /* ====== CONFIG: đổi số WhatsApp ở đây (định dạng quốc tế, không dấu +) ====== */
   const WHATSAPP_NUMBER = "971561191868";
-  const WHATSAPP_TEXT   = "Hi, I'd like to book a massage.";
+  const WHATSAPP_TEXTS  = [
+    "Hi, I’d like to book a massage appointment for now.",
+    "Hello, is there anyone available for a massage service right now?",
+    "Hello, I would like to book a massage appointment for right now."
+  ];
   const PHONE_DISPLAY   = "+971 56 119 1868";
   /* ========================================================================== */
 
-  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_TEXT)}`;
-  document.querySelectorAll('.js-wa').forEach(a => { a.href = waUrl; a.target = "_blank"; a.rel = "noopener"; });
+  const waUrl = () => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_TEXTS[Math.floor(Math.random() * WHATSAPP_TEXTS.length)])}`;
+  document.querySelectorAll('.js-wa').forEach(a => {
+    a.href = waUrl(); a.target = "_blank"; a.rel = "noopener";
+    a.addEventListener('click', () => { a.href = waUrl(); });
+  });
   document.querySelectorAll('.js-phone').forEach(a => a.textContent = PHONE_DISPLAY);
   document.getElementById('yr').textContent = new Date().getFullYear();
 

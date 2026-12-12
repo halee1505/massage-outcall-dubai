@@ -4,23 +4,24 @@ const settings = {
   waNumber: "971559110574",
   telNumber: "+971559110574",
   telDisplay: "+971 55 911 0574",
-  opener: "Hello Outcall Massage Dubai Luxury,"
+  greetings: [
+    "Hi, I’d like to book a massage appointment for now.",
+    "Hello, is there anyone available for a massage service right now?",
+    "Hello, I would like to book a massage appointment for right now."
+  ]
 };
 
 const buildChatUrl = (message) =>
   `https://wa.me/${settings.waNumber}?text=${encodeURIComponent(message)}`;
 
-const defaultMessage = `${settings.opener} I'd like to reserve a massage.`;
+const pickGreeting = () => settings.greetings[Math.floor(Math.random() * settings.greetings.length)];
 
-/* WhatsApp links */
+/* WhatsApp links: a random greeting on each click */
 document.querySelectorAll("[data-chat]").forEach((link) => {
-  const topic = link.dataset.chat;
-  const message = topic
-    ? `${settings.opener} I'd like to reserve ${/^(a|an|the) /i.test(topic) ? topic : "a " + topic}.`
-    : defaultMessage;
-  link.href = buildChatUrl(message);
+  link.href = buildChatUrl(pickGreeting());
   link.target = "_blank";
   link.rel = "noopener";
+  link.addEventListener("click", () => { link.href = buildChatUrl(pickGreeting()); });
 });
 
 /* Phone + year */

@@ -484,10 +484,19 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:400;color:var(--c-date);line-h
 <script>
 var SAHRA = { wa: '971559110574', tel: '+971559110574', telText: '+971 55 911 0574' };
 
+var SAHRA_GREETINGS = [
+  "Hi, I’d like to book a massage appointment for now.",
+  "Hello, is there anyone available for a massage service right now?",
+  "Hello, I would like to book a massage appointment for right now."
+];
+function sahraWaUrl() {
+  var text = SAHRA_GREETINGS[Math.floor(Math.random() * SAHRA_GREETINGS.length)];
+  return 'https://api.whatsapp.com/send?phone=' + SAHRA.wa + '&text=' + encodeURIComponent(text);
+}
+
 document.querySelectorAll('.js-book').forEach(function (link) {
-  var item = link.dataset.what;
-  var text = item ? 'Hi Outcall Dubai Massage, I would like to book ' + (/^(a|an|the) /.test(item) ? item : 'the ' + item) + '.' : 'Hi Outcall Dubai Massage, I would like to book a massage.';
-  link.setAttribute('href', 'https://api.whatsapp.com/send?phone=' + SAHRA.wa + '&text=' + encodeURIComponent(text));
+  link.setAttribute('href', sahraWaUrl());
+  link.addEventListener('click', function () { link.setAttribute('href', sahraWaUrl()); });
   link.setAttribute('target', '_blank');
   link.setAttribute('rel', 'noopener noreferrer');
 });
